@@ -13,10 +13,11 @@ public class LevelUI : MonoBehaviour
     [SerializeField] private GameObject _finishPanel;
     [SerializeField] private Text _finishTime;
 
-    private enum State { Playing, Paused, Finished }
+    private enum State { Playing, Intro, Paused, Finished }
 
     private State _state;
     private int _displayedCrystals = -1;
+    private float _elapsed;
 
     private void Update()
     {
@@ -47,8 +48,30 @@ public class LevelUI : MonoBehaviour
 
         if (_state == State.Playing)
         {
-            _timer.text = $"Время: {FormatTime(Time.timeSinceLevelLoad)}";
+            _elapsed += Time.deltaTime;
+            _timer.text = $"Время: {FormatTime(_elapsed)}";
         }
+    }
+
+    public void BeginIntro()
+    {
+        _state = State.Intro;
+        _player.enabled = false;
+        GetComponent<Canvas>().enabled = false;
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
+    }
+
+    public void EndIntro()
+    {
+        if (_state != State.Intro)
+        {
+            return;
+        }
+
+        _state = State.Playing;
+        GetComponent<Canvas>().enabled = true;
+        SetGameplayActive(true);
     }
 
     public void Resume()
@@ -70,7 +93,7 @@ public class LevelUI : MonoBehaviour
             return;
         }
 
-        string time = FormatTime(Time.timeSinceLevelLoad);
+        string time = FormatTime(_elapsed);
         _timer.text = $"Время: {time}";
         _finishTime.text = $"Время прохождения: {time}";
         _state = State.Finished;
