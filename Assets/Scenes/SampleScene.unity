@@ -1228,7 +1228,8 @@ Transform:
   m_LocalPosition: {x: -15.945, y: 1.276, z: 9.908}
   m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 834173891}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1075043730
@@ -1243,6 +1244,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f93fac3dd31a7a74784bdbcd5ebb9317, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Crystal
+  _pickupEffect: {fileID: 992801373134201426, guid: 8d23d03c1c48803429bb89ef9efb57e8, type: 3}
 --- !u!1 &1194631798
 GameObject:
   m_ObjectHideFlags: 0
@@ -1367,7 +1369,8 @@ Transform:
   m_LocalPosition: {x: -15.945, y: 1.276, z: 12.505}
   m_LocalScale: {x: 0.8, y: 0.8, z: 0.8}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1579387046}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1194631804
@@ -1382,6 +1385,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f93fac3dd31a7a74784bdbcd5ebb9317, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Crystal
+  _pickupEffect: {fileID: 992801373134201426, guid: 8d23d03c1c48803429bb89ef9efb57e8, type: 3}
 --- !u!1001 &1311292236
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4440,6 +4444,130 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2065009108}
   m_CullTransparentMesh: 1
+--- !u!1001 &834173890
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1075043729}
+    m_Modifications:
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4391098639582441947, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_Name
+      value: Crystal Shine
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+--- !u!4 &834173891 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+  m_PrefabInstance: {fileID: 834173890}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &1579387045
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1194631803}
+    m_Modifications:
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4391098639582441947, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+      propertyPath: m_Name
+      value: Crystal Shine
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+--- !u!4 &1579387046 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1495757410953154813, guid: 444da995e4272024ca40bc3301c0d8c1, type: 3}
+  m_PrefabInstance: {fileID: 1579387045}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

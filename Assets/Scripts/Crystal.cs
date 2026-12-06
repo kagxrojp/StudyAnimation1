@@ -2,16 +2,24 @@ using UnityEngine;
 
 public class Crystal : MonoBehaviour
 {
+    [SerializeField] private ParticleSystem _pickupEffect;
+
+    private bool _collected;
+
     private void OnTriggerEnter(Collider other)
     {
-        // Проверяем, есть ли у объекта, который коснулся кристалла, компонент Collector
-        if (other.TryGetComponent<Collector>(out Collector collector))
+        if (_collected || !other.TryGetComponent<Collector>(out var collector))
         {
-            // Вызываем метод добавления кристалла у игрока
-            collector.AddCrystal();
-
-            // Уничтожаем объект кристалла, чтобы он исчез со сцены
-            Destroy(gameObject);
+            return;
         }
+
+        _collected = true;
+        collector.AddCrystal();
+        if (_pickupEffect != null)
+        {
+            Instantiate(_pickupEffect, transform.position, Quaternion.identity);
+        }
+
+        Destroy(gameObject);
     }
 }
